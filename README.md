@@ -14,10 +14,13 @@ make.fun bounty "SOL Tomorrow: The Sharpest One-Line Call".
 python3 main.py
 ```
 
-Output (one sentence):
+Output (one sentence, 157 characters — the bounty's sealed rules
+require at most 160, and the program writes it to
+`/output/entry.txt`, the file the judge compares, as well as
+printing it):
 
 ```
-SOL closes Thursday, Dec 10, at $64, holding its rebound from the $52 low because the quantum scare that caused the crash now has a dated fix — Solana's March 31, 2027 post-quantum mainnet deadline — and the selloff already washed open interest from $7B to $3.2B, leaving no crowded longs overhead.
+SOL closes Thursday, Dec 10, at $64, holding its rebound from the $52 low — quantum scare now has a dated fix: Solana's March 31, 2027 post-quantum deadline.
 ```
 
 ## The call, and why
